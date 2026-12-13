@@ -19,7 +19,22 @@ https://github.com/wbtx/dknk
 
 [lisez 30f [et 29f, . un \\\ . Koid \\ et \\\ . pv ← 28f -eph- \\\\\ [tous \\\\ x ← doc, ⓟⓝⓣ 5L] \\ ←[en fin de parcours \\\ [le 30 \\\\>> . f ←] °± . 4L ! Theua1]] ←, md «»«» README \\ [«» \\ Phrase Éternelle] ← «»«», sou ⓛ loum1-v lai ⓑ \\\, [vai2-v thoen-v \\\ Sourire ← Gnim2-v Dieu \\\] ←] ←
 
--------
+[trois points «»«»«» gne1 ! \\\\ "" grands ← le share \\\ [partage de fichiers] \\←[choix d'un browser, ⓟⓝⓣ Deux] «»«»«» à gauche {[de l'écran] ← vu de l'obs verse \\\}, «» . [v douze], [v quinze \\\\] . Swap °° \\\ ⓟⓝⓣ Three ← ° ←] ← - reliés par des traits \\\\, «»«» «» . un \\, ⓟⓝⓣ Trois Ka1 ° Dai2-v Na1 \\\ . Court -
+
+l'ouvrir !!,  . pv ← \\\ ⓟⓝⓣ Deux ← . deux \\\\ «» «» -
+
+partager ou share même chose - ⇾  \\ Crochets "v douze" °° -
+
+[
+[ou configurer mieux] \\\\ ⓟⓝⓣ 6L ← «»«»«»«»«»«», . v seize \\\, [Meilleures Paroles L'Et °°° \\\\, ⓟⓝⓣ Sanh-b, Comme Ça Je \\\//// [\\\ ⓟⓝⓣ 4F ← Mieux] \\\ ←[github, \\\ p2 ± ← Sanh-b °°± C'Est Trois \\\] M'exprime] ← -
+
+
+[désactiver \\ [«»«»«»«» \\\ ⓟⓝⓣ 5L ← «» dans application \\\ ←[l'a . Swa] github \\ «»«»] ← «»«» "Ouverture \\ [Définition par défaut \\\ «»«»«»« \\\ ⓟⓝⓣ 4L ← » : tout baigne \\\\ grâce à l'Intelligence Artificielle] \\ ← liens pris en charge" ••] ←[v seize] -
+
+[[mêmes effets «»«»«»«» en plus vite - le tour est réglé . «» è] \\\ [pv2 ← -;- \\\] ←, . v seize] ← -
+] - Crochets, . v \\\\ [seize \\\ . Inf ← . Swap] ← quinze «» 
+
+------- ------- -------
 
 readme git \\\ ←[«» "git" flèche \\\, Dieu San2 \\\ . b ← Eai git \\\ hub ←] hub -
 
@@ -50,3 +65,9 @@ et v douze, . tiret \\\\ [\\\ -;- ← . Koid et] - J'Espère passager gt cette d
 tous les browsers [«» font ça [voir précédemment] ←(un)] ←, ça va \\\ pv2 \\\ ←[Marmonne Dieu Aussi] firefox \\\ [di ⓛ louk moet-bv] ↓–\\\ .[←](\\\ , Murmurer Dieu \\ «») -
 
 n'oubliez d'ouvrir README ↓← md –\\ «»  𝛼  p2 ←  𝛼  et télécharger «»«» \\ [«» pho95 barres theuk-b \\\, . pv \\\ .. Ok9 ←[⇾  \\ github di ⓛ toeb] alphas] ← -
+
+-------
+  v quinze -
+
+-------
+  et v seize - 3f barres attention, non visibles \\\ ouvrez \\\ ou ↓← edit –\\\ [-.- °° é] ←
